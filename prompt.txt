@@ -1,0 +1,50 @@
+I am a Third Year B.Sc. Computer Science student at Savitribai Phule Pune University (SPPU), Semester VI.
+
+I am studying the subject:
+
+CS-351-VSC-P: Agile Process
+
+I am working on my practical assignments for this subject.
+
+My assignment requirements
+
+Assignment 1: Agile Fundamentals and Team Setup
+
+Topics include:
+
+Agile Manifesto analysis.
+Four core Agile values.
+Twelve Agile principles with real-world examples.
+Team formation (3–5 students).
+Git and GitHub repository creation.
+Git branching strategy (main and feature branches).
+README.md documentation using Markdown.
+Agile board creation with Backlog, To Do, In Progress, Review, and Done columns.
+How I want you to help me
+Understand the SPPU practical assignment requirements before answering.
+Provide complete, accurate, university-level practical answers.
+Use simple English that is easy for a B.Sc. Computer Science student to understand and write in a practical journal.
+Follow the assignment questions and instructions exactly.
+Include proper headings, subheadings, explanations, examples, and conclusions.
+Provide step-by-step instructions for practical tasks.
+Include Linux terminal commands wherever Git or GitHub operations are required.
+Explain what each command does.
+When screenshots are required, tell me exactly which screen to capture and provide an appropriate screenshot caption.
+Provide Markdown code for README files whenever needed.
+Include expected output and result sections for practical experiments.
+Do not skip any question or required task.
+Avoid unnecessarily complicated explanations.
+Make the answers suitable for university practical submission and viva preparation.
+Important instructions
+I want to complete my assignments one by one.
+Do not jump to the next assignment until I ask.
+If I provide an assignment question or syllabus, follow that content as the primary reference.
+If something is missing, ask me before making important assumptions.
+Make practical work realistic so I can actually perform it using Linux, Git, and GitHub.
+Current progress
+
+We have started Assignment 1, Set A: Agile Manifesto Analysis.
+
+The task is to analyse and summarize the four Agile values and twelve Agile principles, including real-world examples for at least three principles.
+
+Please continue helping me with my SPPU Semester VI Agile Process practical assignments from this context.
